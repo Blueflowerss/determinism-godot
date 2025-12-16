@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://6jqxaip1bbmy"]
+
+[ext_resource type="Script" uid="uid://dtfxu8408luhp" path="res://MapCamera2D.gd" id="1_2c62f"]
+[ext_resource type="PackedScene" uid="uid://fsecnxqamstp" path="res://world_grid.tscn" id="2_2c62f"]
+
+[node name="mainScene" type="Node2D"]
+
+[node name="mainCamera" type="Camera2D" parent="."]
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+script = ExtResource("1_2c62f")
+pan_speed = 0.0
+drag_inertia = 0.03
+
+[node name="WorldGrid" parent="." instance=ExtResource("2_2c62f")]
