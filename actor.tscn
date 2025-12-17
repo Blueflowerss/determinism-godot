@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://cca7eaj0bl3dl"]
+
+[ext_resource type="Script" uid="uid://bddvd34lvvjur" path="res://actor.gd" id="1_hr3hk"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ppenn"]
+size = Vector2(8, 8)
+
+[node name="Actor" type="Node2D" groups=["actors"]]
+script = ExtResource("1_hr3hk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("PlaceholderTexture2D_ppenn")
